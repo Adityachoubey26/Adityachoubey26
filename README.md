@@ -458,8 +458,7 @@ Looking for meaningful issues to contribute to and collaborating with other deve
 <table align="center" width="90%">
 <tr>
 <td align="center">
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Adityachoubey26&theme=radical&background=0D1117&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&hide_border=true&timezone=Asia%2FKolkata" width="95%" alt="GitHub Streak" />
-</td>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Adityachoubey26&theme=radical&background=0D1117&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&hide_border=true&timezone=Asia%2FKolkata&v=2" width="95%" alt="GitHub Streak" /></td>
 </tr>
 </table>
 
